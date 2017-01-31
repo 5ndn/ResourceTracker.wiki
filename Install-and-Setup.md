@@ -9,7 +9,7 @@ You will need to first setup your `config.js` file. An example template can be f
 | `spreadsheetId`|ID of spreadsheet to link to | 
 | `sheetId`      |Name of the first sheet (tab)|
 | `CLIENT_ID`    |API Value                    | 
-| `numberOfUsers'|Number of Users shown        |
+| `numberOfUsers`|Number of Users shown        |
 | `isAuth`       |Should not change            |
 
 
