@@ -18,6 +18,7 @@ You will need to first setup your `config.js` file. An example template can be f
 #### `author`
 
 The author name property can be anything you like. A company name, a user's name, etc.
+
 ---
 #### `spreadsheetId`
 
@@ -25,12 +26,14 @@ The author name property can be anything you like. A company name, a user's name
 
 The spreadsheetId can be found in the url when editing your spreadsheet. If you open the sheet from Google Apps, the url should be `https://docs.google.com/spreadsheets/d/ID_HERE/edit` with "ID_HERE" being the spreadsheet's ID.
 
+---
 #### `sheetId`
 
 ![][sheet-id]
 
 The sheetId is the name of the first tab of the sheet. If you are using our example spreadsheet file, you can leave this property's value as "Scheduler".
 
+---
 #### `CLIENT_ID`
 
 Point your browser to  `https://console.developers.google.com` and create a new project for the resource tracker.
@@ -61,10 +64,12 @@ After successfully creating the ID, you should be presented with a modal that di
 
 ![][clientid-7]
 
+---
 #### `numberOfUsers`
 
 This property takes a number value that controls the number of people you wish to show. "10" is our rough max suggestion.
 
+---
 #### `isAuth`
 
 This property can be ignored and should be kept as `false`. The value will be changed upon authorizing with Google.
