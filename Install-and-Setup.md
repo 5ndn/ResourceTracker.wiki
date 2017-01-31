@@ -2,6 +2,17 @@
 
 You will need to first setup your `config.js` file. An example template can be found in the `src/js/config-example.js` file. To configure the app to pull from your own Google Sheets, you'll need to copy and paste the example, renaming it to be `config.js`
 
+###`config.js`
+| Value          | Description                 |
+|:--------------:|:---------------------------:|
+| `author`       |Can be company, username, etc|
+| `spreadsheetId`|ID of spreadsheet to link to | 
+| `sheetId`      |Name of the first sheet (tab)|
+| `CLIENT_ID`    |API Value                    | 
+| `numberOfUsers'|Number of Users shown        |
+| `isAuth`       |Should not change            |
+
+
 #### Author Name - `author`
 
 The author name property can be anything you like. A company name, a user's name, etc.
