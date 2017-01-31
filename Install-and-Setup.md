@@ -7,11 +7,11 @@ You will need to first setup your `config.js` file. An example template can be f
 | Value          | Description                 |Details               |
 |:--------------:|:---------------------------:|:--------------------:|
 | `author`       |Can be company, username, etc|[Info](#author)       |
-| `spreadsheetId`|ID of spreadsheet to link to |[Info](#spreadsheetId)|
-| `sheetId`      |Name of the first sheet (tab)|[Info](#sheetId)      |
-| `CLIENT_ID`    |API Value                    |[Info](#CLIENT_ID)    | 
-| `numberOfUsers`|Number of Users shown        |[Info](#numberOfUsers)|
-| `isAuth`       |Should not change            |[Info](#isAuth)       |
+| `spreadsheetId`|ID of spreadsheet to link to |[Info](#spreadsheetid)|
+| `sheetId`      |Name of the first sheet (tab)|[Info](#sheetid)      |
+| `CLIENT_ID`    |API Value                    |[Info](#client_id)    | 
+| `numberOfUsers`|Number of Users shown        |[Info](#numberofusers)|
+| `isAuth`       |Should not change            |[Info](#isauth)       |
 
 ## Details
 
