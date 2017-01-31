@@ -18,7 +18,7 @@ You will need to first setup your `config.js` file. An example template can be f
 #### `author`
 
 The author name property can be anything you like. A company name, a user's name, etc.
-
+---
 #### `spreadsheetId`
 
 ![][spreadsheet-id]
