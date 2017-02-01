@@ -50,23 +50,19 @@ After navigating to the Google Sheets API Dashboard, find the "Enable" button an
 
 After the API has been enabled, navigate to the "Credentials" tab in the sidebar, and choose "OAuth consent screen". Choose your email address from the dropdown if it's not selected already and fill in the "Product name shown to users". The other fields are optional, so you can click save with the previous two filled out.
 
-![][clientid-4]
-<p align="center"><a href=""><img src="" width="512"></a></p>
+<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-4.png"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-4.png" width="512"></a></p>
 
 After saving the OAuth consent screen settings, back on the Credentials tab, choose "OAuth client ID" from the "Create credentials" dropdown.
 
-![][clientid-5]
-<p align="center"><a href=""><img src="" width="512"></a></p>
+<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-5.png"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-5.png" width="512"></a></p>
 
 Choose "Web application" from the Application type list and give your client ID a name. Add any and all URIs you plan to host the application at under Authorized JavaScript origins. In our example, we simply used "localhost". After adding all Authorized origins, click Create.
 
-![][clientid-6]
-<p align="center"><a href=""><img src="" width="512"></a></p>
+<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-6.png"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-6.png" width="512"></a></p>
 
 After successfully creating the ID, you should be presented with a modal that displays your client ID and a client secret. The client ID from the first field is what you need for the `spreadsheetId` property in the configuration.
 
-![][clientid-7]
-<p align="center"><a href=""><img src="" width="512"></a></p>
+<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-7.png"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-7.png" width="512"></a></p>
 
 ---
 #### `numberOfUsers`
