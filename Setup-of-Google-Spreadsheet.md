@@ -5,7 +5,7 @@ The example Google spreadsheet template can be found in the `templates` director
 ## Adding a Project
 To add a project, simply add to column A a "slug" *(No longer than four characters for formatting reasons)* and then a hex color value one space after the slug.
 
-<p align="center"><a href="https://raw.githubusercontent.com/5ndn/ResourceTracker/master/docs/imgs/template_screenshot.png?raw=true"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/template_screenshot.png" width="512"></a></p>
+<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/slug.png?raw=true"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/slug.png" width="512"></a></p>
 
 ## Adding a Project to a Resource
 To add a project to a resource, edit the specific day and type the project's 
