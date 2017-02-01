@@ -9,7 +9,9 @@ To add a project, simply add to column A (rows 2 and lower) a "slug" *(No longer
 <p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/slug.png?raw=true"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/slug.png" width="auto"></a></p>
 
 ###Adding a Company Key
-To add/update a company key, 
+To add/update a company color key, add a name and hex value to cell A1. Additional companies/names will need to be pipe-delimited with a space. 
+
+`Company 1 #FF0000 | Company 2 #008000 | Open #FFFFFF`
 
 ## Adding a Project to a Resource
 To add a project to a resource, edit the specific day and type the project's 
