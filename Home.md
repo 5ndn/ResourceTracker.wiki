@@ -8,7 +8,7 @@ A Resource Tracker built on React, Flux, and the Google Spreadsheets API. A simp
 2. [Setup the config.js file](https://github.com/5ndn/ResourceTracker/wiki/Setup-of-config.js)
 3. [Setup the Google Spreadsheet with Users and Projects](https://github.com/5ndn/ResourceTracker/wiki/Setup-of-Google-Spreadsheet)
 4. Copy the necessary files to your server
-5. Enjoy
+5. Continue to ongoing resource updates as necessary
 
 ##Resources
 
