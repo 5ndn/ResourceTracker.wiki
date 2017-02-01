@@ -20,7 +20,7 @@ The author name property can be anything you like. A company name, a user's name
 ---
 #### `spreadsheetId`
 
-<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/spreadsheet-id.png"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/spreadsheet-id.png" width="512"></a></p>
+<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/spreadsheet-id.png?raw=true"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/spreadsheet-id.png" width="512"></a></p>
 
 The spreadsheetId can be found in the url when editing your spreadsheet. If you open the sheet from Google Apps, the url should be `https://docs.google.com/spreadsheets/d/ID_HERE/edit` with "ID_HERE" being the spreadsheet's ID.
 
