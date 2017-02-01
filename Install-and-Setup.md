@@ -2,7 +2,7 @@
 
 You will need to first setup your `config.js` file. An example template can be found in the `src/js/config-example.js` file. To configure the app to pull from your own Google Sheets, you'll need to copy and paste the example, renaming it to be `config.js`
 
-##Summary — `config.js`
+##Summary of `config.js` values
 
 | Value          | Description                 |Details               |
 |:--------------:|:---------------------------:|:--------------------:|
