@@ -71,4 +71,4 @@ This property can be ignored and should be kept as `false`. The value will be ch
 
 #Setup of the Google Spreadsheet
 
-A blank Google Spreadsheet template can be found in the `FOLDERLOCATION` or copied directly [from this hosted template](https://docs.google.com/spreadsheets/d/1L2a9nV_a_B6cH0rkovMlSitdfQ0KEF52GW-RJx1eGDc/edit?usp=sharing).
+The example Google spreadsheet template can be found in the `templates` directory or copied directly [from this hosted template](https://docs.google.com/spreadsheets/d/1L2a9nV_a_B6cH0rkovMlSitdfQ0KEF52GW-RJx1eGDc/edit?usp=sharing). The template provides examples on how to format projects, resources, and specific dates.
