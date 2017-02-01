@@ -1,5 +1,6 @@
 * [Home](https://github.com/5ndn/ResourceTracker/wiki)
   * [Setup & Configuration](https://github.com/5ndn/ResourceTracker/wiki/Setup-&-Configuration)
     * [Setup of config.js](https://github.com/5ndn/ResourceTracker/wiki/Setup-of-config.js)
+    * [Setup of Google Spreadsheet](https://github.com/5ndn/ResourceTracker/wiki/Setup-of-Google-Spreadsheet)
   * [How To Use](https://github.com/5ndn/ResourceTracker/wiki/How-to-Use)
   * [FAQ](https://github.com/5ndn/ResourceTracker/wiki/FAQ)
