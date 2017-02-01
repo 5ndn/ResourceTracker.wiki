@@ -1,3 +1,11 @@
+## Installation
+
+1. Clone the Repo
+2. Setup the config.js file
+3. Setup the Google Spreadsheet with Users and Projects
+4. Copy the necessary files to your server
+5. Enjoy
+
 ###Before You Start
 
 You will need to first setup your `config.js` file. An example template can be found in the `src/js/config-example.js` file. To configure the app to pull from your own Google Sheets, you'll need to copy and paste the example, renaming it to be `config.js`
