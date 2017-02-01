@@ -15,3 +15,5 @@ To add a project to a resource, edit the specific day and type the project's
 
 ## Marking a date as a "Deliverable"
 Certain dates are needed to be marked as "Deliverables". In order to achieve this, append to a projects slug "-DLVR" in the date's field. This will mark the day with a red border in the build.
+
+<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/faq-open.png?raw=true"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/faq-open.png" width="auto"></a></p>
