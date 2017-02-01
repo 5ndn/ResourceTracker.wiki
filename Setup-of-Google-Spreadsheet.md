@@ -11,7 +11,7 @@ To add a project, simply add to column A (rows 2 and lower) a "slug" *(No longer
 To add a project to a resource, edit the specific day and type the project's 
 "slug" into the field.
 
-<p align="center"><a href="https://raw.githubusercontent.com/5ndn/ResourceTracker/master/docs/imgs/template_screenshot.png?raw=true"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/template_screenshot.png" width="512"></a></p>
+<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/project.png?raw=true"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/project.png" width="512"></a></p>
 
 ## Marking a date as a "Deliverable"
 Certain dates are needed to be marked as "Deliverables". In order to achieve this, append to a projects slug "-DLVR" in the date's field. This will mark the day with a red border in the build.
