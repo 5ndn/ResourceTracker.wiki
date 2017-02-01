@@ -2,7 +2,7 @@ A Resource Tracker built on React, Flux, and the Google Spreadsheets API. A simp
 
 <p align="center"><a href="https://github.com/5ndn/ResourceTracker/raw/master/docs/imgs/front-end-demo.png"><img src="https://github.com/5ndn/ResourceTracker/raw/master/docs/imgs/front-end-demo.png" width="768px"></a></p>
 
-## Installation
+##Installation
 
 1. Clone the Repo
 2. [Setup the config.js file](https://github.com/5ndn/ResourceTracker/wiki/Setup-of-config.js)
