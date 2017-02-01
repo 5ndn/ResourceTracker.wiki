@@ -68,3 +68,7 @@ This property takes a number value that controls the number of people you wish t
 #### `isAuth`
 
 This property can be ignored and should be kept as `false`. The value will be changed upon authorizing with Google.
+
+#Setup of the Google Spreadsheet
+
+A blank Google Spreadsheet template can be found in the `FOLDERLOCATION` or copied directly [from this hosted template](https://docs.google.com/spreadsheets/d/1L2a9nV_a_B6cH0rkovMlSitdfQ0KEF52GW-RJx1eGDc/edit?usp=sharing).
