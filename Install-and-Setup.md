@@ -22,14 +22,14 @@ The author name property can be anything you like. A company name, a user's name
 ---
 #### `spreadsheetId`
 
-![][spreadsheet-id]
+<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/spreadsheet-id.png"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/spreadsheet-id.png" width="512"></a></p>
 
 The spreadsheetId can be found in the url when editing your spreadsheet. If you open the sheet from Google Apps, the url should be `https://docs.google.com/spreadsheets/d/ID_HERE/edit` with "ID_HERE" being the spreadsheet's ID.
 
 ---
 #### `sheetId`
 
-![][sheet-id]
+<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/sheet-id.png"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/sheet-id.png" width="512"></a></p>
 
 The sheetId is the name of the first tab of the sheet. If you are using our example spreadsheet file, you can leave this property's value as "Scheduler".
 
@@ -73,12 +73,3 @@ This property takes a number value that controls the number of people you wish t
 #### `isAuth`
 
 This property can be ignored and should be kept as `false`. The value will be changed upon authorizing with Google.
-
-[spreadsheet-id]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/spreadsheet-id.png
-[sheet-id]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/sheet-id.png
-[clientid-2]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-2.png
-[clientid-3]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-3.png
-[clientid-4]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-4.png
-[clientid-5]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-5.png
-[clientid-6]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-6.png
-[clientid-7]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-7.png
