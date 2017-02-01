@@ -3,5 +3,4 @@
      * [Setup Google Sheet](https://github.com/5ndn/ResourceTracker/wiki/Setup-of-Google-Spreadsheet)
      * [Setup config.js](https://github.com/5ndn/ResourceTracker/wiki/Setup-of-config.js)
   * [Resources](https://github.com/5ndn/ResourceTracker/wiki#resources)
-    * [How To Use](https://github.com/5ndn/ResourceTracker/wiki/How-to-Use)
     * [FAQ](https://github.com/5ndn/ResourceTracker/wiki/FAQ)
