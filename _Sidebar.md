@@ -1,5 +1,5 @@
 * [Home](https://github.com/5ndn/ResourceTracker/wiki)
   * [Setup & Configuration](https://github.com/5ndn/ResourceTracker/wiki/Setup-&-Configuration)
-   * [Setup of config.js](https://github.com/5ndn/ResourceTracker/wiki/Setup-of-config.js)
+    * [Setup of config.js](https://github.com/5ndn/ResourceTracker/wiki/Setup-of-config.js)
   * [How To Use](https://github.com/5ndn/ResourceTracker/wiki/How-to-Use)
   * [FAQ](https://github.com/5ndn/ResourceTracker/wiki/FAQ)
