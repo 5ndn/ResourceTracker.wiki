@@ -2,8 +2,8 @@ The example Google spreadsheet template can be found in the `templates` director
 
 <p align="center"><a href="https://raw.githubusercontent.com/5ndn/ResourceTracker/master/docs/imgs/template_screenshot.png?raw=true"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/template_screenshot.png" width="512"></a></p>
 
-## Adding a Project
-To add a project, simply add to column A a "slug" *(No longer than four characters for formatting reasons)* and then a hex color value one space after the slug.
+## Adding/Managing Projects
+To add a project, simply add to column A (rows 2 and lower) a "slug" *(No longer than four characters for formatting reasons)* and then a hex color value one space after the slug.
 
 <p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/slug.png?raw=true"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/slug.png" width="auto"></a></p>
 
