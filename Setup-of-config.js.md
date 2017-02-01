@@ -27,7 +27,7 @@ The spreadsheetId can be found in the url when editing your spreadsheet. If you 
 ---
 #### `sheetId`
 
-<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/sheet-id.png"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/sheet-id.png" width="512"></a></p>
+<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/sheet-id.png?raw=true"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/sheet-id.png" width="512"></a></p>
 
 The sheetId is the name of the first tab of the sheet. If you are using our example spreadsheet file, you can leave this property's value as "Scheduler".
 
@@ -35,19 +35,19 @@ The sheetId is the name of the first tab of the sheet. If you are using our exam
 #### `CLIENT_ID`
 
 1. Point your browser to  `https://console.developers.google.com` and create a new project for the resource tracker.
-<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-1.png"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-1.png" width="512"></a></p>
+<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-1.png?raw=true"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-1.png" width="512"></a></p>
 2. After creating the project, navigate to the Library tab and click on "Sheets API" under the Google Apps API column
-<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-2.png"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-2.png" width="512"></a></p>
+<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-2.png?raw=true"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-2.png" width="512"></a></p>
 3. After navigating to the Google Sheets API Dashboard, find the "Enable" button and click to enable access.
-<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-3.png"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-3.png" width="512"></a></p>
+<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-3.png?raw=true"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-3.png" width="512"></a></p>
 4. After the API has been enabled, navigate to the "Credentials" tab in the sidebar, and choose "OAuth consent screen". Choose your email address from the dropdown if it's not selected already and fill in the "Product name shown to users". The other fields are optional, so you can click save with the previous two filled out.
-<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-4.png"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-4.png" width="512"></a></p>
+<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-4.png?raw=true"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-4.png" width="512"></a></p>
 5. After saving the OAuth consent screen settings, back on the Credentials tab, choose "OAuth client ID" from the "Create credentials" dropdown.
-<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-5.png"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-5.png" width="512"></a></p>
+<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-5.png?raw=true"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-5.png" width="512"></a></p>
 6. Choose "Web application" from the Application type list and give your client ID a name. Add any and all URIs you plan to host the application at under Authorized JavaScript origins. In our example, we simply used "localhost". After adding all Authorized origins, click Create.
-<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-6.png"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-6.png" width="512"></a></p>
+<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-6.png?raw=true"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-6.png" width="512"></a></p>
 7. After successfully creating the ID, you should be presented with a modal that displays your client ID and a client secret. The client ID from the first field is what you need for the `spreadsheetId` property in the configuration.
-<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-7.png"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-7.png" width="512"></a></p>
+<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-7.png?raw=true"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-7.png" width="512"></a></p>
 
 ---
 #### `numberOfUsers`
