@@ -38,31 +38,35 @@ The sheetId is the name of the first tab of the sheet. If you are using our exam
 
 Point your browser to  `https://console.developers.google.com` and create a new project for the resource tracker.
 
-![][clientid-1]
+<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-1.png"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-1.png" width="512"></a></p>
 
 After creating the project, navigate to the Library tab and click on "Sheets API" under the Google Apps API column
 
-![][clientid-2]
+<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-2.png"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-2.png" width="512"></a></p>
 
 After navigating to the Google Sheets API Dashboard, find the "Enable" button and click to enable access.
 
-![][clientid-3]
+<p align="center"><a href="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-3.png"><img src="https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-3.png" width="512"></a></p>
 
 After the API has been enabled, navigate to the "Credentials" tab in the sidebar, and choose "OAuth consent screen". Choose your email address from the dropdown if it's not selected already and fill in the "Product name shown to users". The other fields are optional, so you can click save with the previous two filled out.
 
 ![][clientid-4]
+<p align="center"><a href=""><img src="" width="512"></a></p>
 
 After saving the OAuth consent screen settings, back on the Credentials tab, choose "OAuth client ID" from the "Create credentials" dropdown.
 
 ![][clientid-5]
+<p align="center"><a href=""><img src="" width="512"></a></p>
 
 Choose "Web application" from the Application type list and give your client ID a name. Add any and all URIs you plan to host the application at under Authorized JavaScript origins. In our example, we simply used "localhost". After adding all Authorized origins, click Create.
 
 ![][clientid-6]
+<p align="center"><a href=""><img src="" width="512"></a></p>
 
 After successfully creating the ID, you should be presented with a modal that displays your client ID and a client secret. The client ID from the first field is what you need for the `spreadsheetId` property in the configuration.
 
 ![][clientid-7]
+<p align="center"><a href=""><img src="" width="512"></a></p>
 
 ---
 #### `numberOfUsers`
@@ -74,10 +78,8 @@ This property takes a number value that controls the number of people you wish t
 
 This property can be ignored and should be kept as `false`. The value will be changed upon authorizing with Google.
 
-
 [spreadsheet-id]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/spreadsheet-id.png
 [sheet-id]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/sheet-id.png
-[clientid-1]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-1.png
 [clientid-2]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-2.png
 [clientid-3]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-3.png
 [clientid-4]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-4.png
