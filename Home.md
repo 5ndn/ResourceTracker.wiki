@@ -4,6 +4,6 @@ A Resource Tracker built on React, Flux, and the Google Spreadsheets API. A simp
 
 ##Resources
 
-* [Configuration](https://github.com/5ndn/ResourceTracker/wiki/Configuration)
+* [Setup & Configuration](https://github.com/5ndn/ResourceTracker/wiki/Setup-&-Configuration)
 * [How to Use](https://github.com/5ndn/ResourceTracker/wiki/How-to-Use)
 * [FAQ](https://github.com/5ndn/ResourceTracker/wiki/FAQ)
