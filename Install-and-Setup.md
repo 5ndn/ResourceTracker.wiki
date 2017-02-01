@@ -74,12 +74,13 @@ This property takes a number value that controls the number of people you wish t
 
 This property can be ignored and should be kept as `false`. The value will be changed upon authorizing with Google.
 
-[spreadsheet-id]: ./imgs/spreadsheet-id.png
-[sheet-id]: ./imgs/sheet-id.png
-[clientid-1]: ./imgs/client-id-1.png
-[clientid-2]: ./imgs/client-id-2.png
-[clientid-3]: ./imgs/client-id-3.png
-[clientid-4]: ./imgs/client-id-4.png
-[clientid-5]: ./imgs/client-id-5.png
-[clientid-6]: ./imgs/client-id-6.png
-[clientid-7]: ./imgs/client-id-7.png
+
+[spreadsheet-id]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/spreadsheet-id.png
+[sheet-id]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/sheet-id.png
+[clientid-1]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-1.png
+[clientid-2]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-2.png
+[clientid-3]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-3.png
+[clientid-4]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-4.png
+[clientid-5]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-5.png
+[clientid-6]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-6.png
+[clientid-7]: https://github.com/5ndn/ResourceTracker/blob/master/docs/imgs/client-id-7.png
