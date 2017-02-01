@@ -2,7 +2,7 @@
 
 1. Clone the Repo
 2. [Setup the config.js file](#setup-of-configjs)
-3. Setup the Google Spreadsheet with Users and Projects
+3. [Setup the Google Spreadsheet with Users and Projects](#setup-of-the-google-spreadsheet)
 4. Copy the necessary files to your server
 5. Enjoy
 
