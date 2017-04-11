@@ -2,7 +2,7 @@ A simple, easy to use responsive web app for displaying and tracking resources b
 
 <p align="center"><a href="https://github.com/5ndn/ResourceTracker/raw/master/docs/imgs/front-end-demo.png"><img src="https://github.com/5ndn/ResourceTracker/raw/master/docs/imgs/front-end-demo.png" width="768px"></a></p>
 
-##Installation
+## Installation
 
 1. Clone the Repo
 2. [Setup the Google Spreadsheet with Users and Projects](https://github.com/5ndn/ResourceTracker/wiki/Setup-of-Google-Spreadsheet)
@@ -10,6 +10,6 @@ A simple, easy to use responsive web app for displaying and tracking resources b
 4. Copy the necessary files to your server
 5. Continue to make ongoing resource updates as necessary in Google Spreadsheets
 
-##Resources
+## Resources
 
 * [FAQ](https://github.com/5ndn/ResourceTracker/wiki/FAQ)
